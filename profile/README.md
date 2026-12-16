@@ -9,7 +9,7 @@
 | **[SUPERNOVA](https://ovniaudio.com/supernova)** | Turns an image or a video into particles that move with the music. Coming soon. | macOS |
 | **[TELESCOPE](https://ovniaudio.com/telescope)** | Shows what is in your mix, one lens at a time. Coming soon. | macOS · Windows |
 
-ORBIT and DUSTFIELD are free. Every control was measured against professional references, and both were tested blind before release.
+ORBIT and DUSTFIELD are free. Every control of ORBIT was measured against professional references. DUSTFIELD was measured against professional references too, and tested blind before release.
 
 ### Download
 
