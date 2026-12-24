@@ -9,7 +9,7 @@
 | **[ORBIT](https://ovniaudio.com/orbit)** 0.4 | Sets any sound in motion around your head, in time with your track. Made for headphones. | macOS (VST3 · AU) · Windows (VST3) |
 | **[DUSTFIELD](https://ovniaudio.com/dustfield)** 0.2 | An echo. It opens as a ping-pong echo, bass included; Clean Echo is a clean stereo echo. | macOS (VST3 · AU) · Windows (VST3) |
 
-They are all free, on their own or together in the **[OVNI Bundle](https://ovniaudio.com/bundle)**, one download. On Windows the bundle has TELESCOPE, ORBIT and DUSTFIELD.
+These four are free, on their own or together in the **[OVNI Bundle](https://ovniaudio.com/bundle)**, one download. On Windows the bundle has TELESCOPE, ORBIT and DUSTFIELD.
 
 ### Download
 
